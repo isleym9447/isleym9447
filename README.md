@@ -43,7 +43,7 @@ Currently expanding my knowledge of:
 - The best chocolate chip cookie recipe
 
 ### Send a Messenger (contact) ###
-- email: isleym9447@student.faytechcc.edu
+- email: matteanisley@gmail.com
 - github: isleym9447
 - discord: peachteaos
 
